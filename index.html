@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Peluquería Ganesha | The Editorial Experience</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@300;400;600;800&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container": "#201f1f",
+                        "outline-variant": "#4d4635",
+                        "inverse-surface": "#e5e2e1",
+                        "tertiary-container": "#b2b3b3",
+                        "inverse-primary": "#745b00",
+                        "primary-fixed": "#ffe08b",
+                        "error-container": "#93000a",
+                        "primary": "#f3ca50",
+                        "tertiary-fixed": "#e2e2e2",
+                        "on-error": "#690005",
+                        "secondary-fixed": "#e5e2e1",
+                        "background": "#131313",
+                        "on-secondary": "#313030",
+                        "outline": "#99907c",
+                        "on-secondary-container": "#b7b5b4",
+                        "on-primary-fixed-variant": "#584400",
+                        "surface-container-high": "#2a2a2a",
+                        "surface-container-low": "#1c1b1b",
+                        "surface-variant": "#353534",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "on-secondary-fixed": "#1c1b1b",
+                        "tertiary": "#cecece",
+                        "secondary-fixed-dim": "#c8c6c5",
+                        "on-primary-container": "#564300",
+                        "surface-bright": "#3a3939",
+                        "on-surface-variant": "#d0c5af",
+                        "on-tertiary": "#2f3131",
+                        "error": "#ffb4ab",
+                        "on-surface": "#e5e2e1",
+                        "tertiary-fixed-dim": "#c6c6c7",
+                        "secondary": "#c8c6c5",
+                        "primary-container": "#d5af37",
+                        "on-primary-fixed": "#241a00",
+                        "on-primary": "#3d2f00",
+                        "on-secondary-fixed-variant": "#474746",
+                        "on-tertiary-fixed-variant": "#454747",
+                        "on-background": "#e5e2e1",
+                        "on-tertiary-container": "#444546",
+                        "surface-dim": "#131313",
+                        "inverse-on-surface": "#313030",
+                        "surface-container-highest": "#353534",
+                        "secondary-container": "#474746",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-error-container": "#ffdad6",
+                        "surface": "#131313",
+                        "surface-tint": "#eac249",
+                        "primary-fixed-dim": "#eac249"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            background-color: #131313;
+            color: #e5e2e1;
+            font-family: 'Manrope', sans-serif;
+        }
+
+        .serif {
+            font-family: 'Noto Serif', serif;
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .glass-nav {
+            background-color: rgba(19, 19, 19, 0.7);
+            backdrop-filter: blur(24px);
+        }
+
+        .gold-gradient {
+            background: linear-gradient(135deg, #f3ca50 0%, #d5af37 100%);
+        }
+    </style>
+</head>
+
+<body class="selection:bg-primary selection:text-on-primary">
+    <!-- TopNavBar -->
+    <nav class="fixed top-0 w-full z-50 rounded-none glass-nav">
+        <div class="flex justify-between items-center px-8 py-6 max-w-full mx-auto">
+            <div
+                class="text-2xl font-bold tracking-widest text-[#F3CA50] font-['Noto_Serif'] tracking-tighter uppercase">
+                GANESHA</div>
+            <div class="hidden md:flex gap-8 items-center">
+                <a class="text-[#F3CA50] border-b-2 border-[#F3CA50] pb-1 font-['Noto_Serif'] tracking-tighter uppercase text-sm"
+                    href="#home">Home</a>
+                <a class="text-[#E5E2E1] hover:text-[#F3CA50] transition-colors font-['Noto_Serif'] tracking-tighter uppercase text-sm"
+                    href="#about">About Us</a>
+                <a class="text-[#E5E2E1] hover:text-[#F3CA50] transition-colors font-['Noto_Serif'] tracking-tighter uppercase text-sm"
+                    href="#services">Services</a>
+                <a class="text-[#E5E2E1] hover:text-[#F3CA50] transition-colors font-['Noto_Serif'] tracking-tighter uppercase text-sm"
+                    href="#stylist">Stylists</a>
+                <a class="text-[#E5E2E1] hover:text-[#F3CA50] transition-colors font-['Noto_Serif'] tracking-tighter uppercase text-sm"
+                    href="#location">Location</a>
+            </div>
+            <button
+                class="gold-gradient text-on-primary px-6 py-2 font-bold tracking-widest uppercase text-xs hover:opacity-80 transition-opacity active:scale-95 duration-150">
+                BOOK NOW
+            </button>
+        </div>
+    </nav>
+    <!-- Hero Carousel (Static Representation of Modern Carousel) -->
+    <section class="relative h-screen w-full overflow-hidden bg-surface" id="home">
+        <div class="absolute inset-0">
+            <img alt="Luxury Salon Interior"
+                class="w-full h-full object-cover opacity-50 grayscale hover:grayscale-0 transition-all duration-1000"
+                data-alt="Interior of a luxury hair salon with gold accents, leather chairs, and warm ambient lighting in a high-end atelier style."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAWvgsg-LTA4PSTgmk2kmNMpAbESQe1R0IDLBM4ke6j68pQZSmz6zNTtjgLxfr_vcTB7xJnpzQ-imUKAPb7MANsvhjK2_Az4weI10x28SWW5QTJnn800xxuq9J_t5euTN3h-NMuhvgnxAAZ8ZfERq6MikEKpURg9HJyU34S0C5SoZL3J1SuIu6TfNZUuUb73Zk0wpgEzptA1hPYriWClTTUmdfT1aGzZJhl5sLcjgp7fmx24Im_a5SBz1AIuijJLNph1o7BVx19wzM" />
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+        <div class="relative h-full flex flex-col justify-center px-12 md:px-24">
+            <span class="text-primary font-label uppercase tracking-[0.4em] mb-4 text-xs">Est. 2024 — Maipú,
+                Santiago</span>
+            <h1 class="serif text-6xl md:text-9xl leading-none tracking-tighter mb-8 max-w-4xl">
+                The <span class="italic text-primary-container">Art</span> of <br />Hair Editorial
+            </h1>
+            <p class="max-w-md text-on-surface-variant font-light leading-relaxed mb-10">
+                Experience the hushed exclusivity of Ganesha. Where artisan techniques meet global trends.
+                <span class="block mt-2 text-[10px] uppercase tracking-widest text-outline">Hero Image:
+                    1920x1080px</span>
+            </p>
+            <div class="flex items-center gap-6">
+                <button class="gold-gradient px-8 py-4 text-on-primary font-bold uppercase tracking-widest text-sm">View
+                    Portfolio</button>
+                <div class="w-24 h-[1px] bg-outline-variant"></div>
+                <span class="serif italic text-lg">Daniela González</span>
+            </div>
+        </div>
+        <!-- Carousel Indicators -->
+        <div class="absolute right-12 bottom-12 flex flex-col gap-4">
+            <div class="w-1 h-12 bg-primary"></div>
+            <div class="w-1 h-12 bg-surface-container-highest"></div>
+            <div class="w-1 h-12 bg-surface-container-highest"></div>
+        </div>
+    </section>
+    <!-- Who We Are -->
+    <section class="py-32 px-12 md:px-24 bg-surface-container-low" id="about">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-24 items-center">
+            <div class="relative">
+                <div class="aspect-[3/4] bg-surface-container-high relative overflow-hidden">
+                    <img alt="Styling process"
+                        class="w-full h-full object-cover mix-blend-luminosity hover:mix-blend-normal transition duration-700"
+                        data-alt="Close up of a professional hairstylist carefully working on a client's hair with focused studio lighting and a dark background."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCypDmz3G6TpOzxeJP-GWrs5Fhe6nlnfu7hobV4J29rJeP076dC61C9tz6ty7o5-SjD2txOxAMmYjfGPSntDxRGdMMjZrf72JISTG3ew_GsMFZa1zkQZkXfwG2enXWjSDZh7D-YKxL30NawvxkrvvwmhlQ1o08vznNcmAI1oLcWbkL5Hl08Gyr9yXpyjd0R7QIb5-0PJdmkVLHnwa9NgBBntOGj0Xhc2Cq8u1DTZx2QIZnUDaKHHFMiM7dLLb_tv0oPtOQYoGksX_m6" />
+                    <div class="absolute inset-0 bg-primary/5"></div>
+                </div>
+                <div
+                    class="absolute -bottom-8 -right-8 w-48 h-48 border-outline-variant border-[0.5px] p-2 hidden md:block">
+                    <div class="w-full h-full bg-background flex items-center justify-center p-4">
+                        <span class="serif text-xs text-center leading-tight uppercase tracking-widest">A Legacy of
+                            Beauty &amp; Health</span>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <h2 class="serif text-4xl md:text-6xl mb-12 leading-tight">Authenticity in <br /><span
+                        class="italic">Every Strand.</span></h2>
+                <p class="text-on-surface-variant leading-relaxed text-lg mb-8">
+                    En Peluquería Ganesha, no solo transformamos el color; elevamos la confianza. Nuestra esencia reside
+                    en la búsqueda de la perfección técnica combinada con un cuidado meticuloso de la salud capilar.
+                </p>
+                <p class="text-on-surface-variant font-light leading-relaxed mb-12">
+                    Nacido en el corazón de Maipú, nuestro atelier se aleja de lo convencional para ofrecer una
+                    experiencia editorial personalizada. Cada servicio es un ritual de belleza diseñado exclusivamente
+                    para ti.
+                </p>
+                <div class="flex gap-12 text-primary font-bold text-xs tracking-widest">
+                    <div class="flex flex-col gap-2">
+                        <span class="text-3xl serif">100%</span>
+                        <span class="uppercase">Organic Products</span>
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <span class="text-3xl serif">5+</span>
+                        <span class="uppercase">Years Expert</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Services & Prices -->
+    <section class="py-32 px-12 md:px-24 bg-surface" id="services">
+        <div class="text-center mb-24">
+            <h2 class="serif text-5xl md:text-7xl mb-4">The Menu</h2>
+            <p class="uppercase tracking-[0.5em] text-outline text-xs">Curated Treatments &amp; Expert Styling</p>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-px bg-outline-variant/20">
+            <!-- Service Item -->
+            <div class="bg-surface p-12 group hover:bg-surface-container-low transition-colors duration-500">
+                <div class="flex justify-between items-start mb-6">
+                    <div>
+                        <h3 class="serif text-3xl mb-2 group-hover:text-primary transition-colors">Coloración Capilar
+                        </h3>
+                        <p class="text-on-surface-variant text-sm font-light max-w-xs">Técnicas de color personalizadas
+                            para un brillo duradero.</p>
+                    </div>
+                    <span class="serif text-2xl text-primary-container">Desde $45.000</span>
+                </div>
+                <div class="text-[10px] text-outline uppercase tracking-widest">Service Image Ref: 600x400px</div>
+            </div>
+            <div class="bg-surface p-12 group hover:bg-surface-container-low transition-colors duration-500">
+                <div class="flex justify-between items-start mb-6">
+                    <div>
+                        <h3 class="serif text-3xl mb-2 group-hover:text-primary transition-colors">Balayage Signature
+                        </h3>
+                        <p class="text-on-surface-variant text-sm font-light max-w-xs">Degradados naturales con acabados
+                            modernos y sofisticados.</p>
+                    </div>
+                    <span class="serif text-2xl text-primary-container">Desde $85.000</span>
+                </div>
+            </div>
+            <div class="bg-surface p-12 group hover:bg-surface-container-low transition-colors duration-500">
+                <div class="flex justify-between items-start mb-6">
+                    <div>
+                        <h3 class="serif text-3xl mb-2 group-hover:text-primary transition-colors">Alisado Orgánico</h3>
+                        <p class="text-on-surface-variant text-sm font-light max-w-xs">Control de frizz y suavidad
+                            extrema sin químicos agresivos.</p>
+                    </div>
+                    <span class="serif text-2xl text-primary-container">Desde $60.000</span>
+                </div>
+            </div>
+            <div class="bg-surface p-12 group hover:bg-surface-container-low transition-colors duration-500">
+                <div class="flex justify-between items-start mb-6">
+                    <div>
+                        <h3 class="serif text-3xl mb-2 group-hover:text-primary transition-colors">Decoloración Global
+                        </h3>
+                        <p class="text-on-surface-variant text-sm font-light max-w-xs">Transformaciones audaces con
+                            máxima protección capilar.</p>
+                    </div>
+                    <span class="serif text-2xl text-primary-container">Desde $95.000</span>
+                </div>
+            </div>
+            <div class="bg-surface p-12 group hover:bg-surface-container-low transition-colors duration-500">
+                <div class="flex justify-between items-start mb-6">
+                    <div>
+                        <h3 class="serif text-3xl mb-2 group-hover:text-primary transition-colors">Reparación Profunda
+                        </h3>
+                        <p class="text-on-surface-variant text-sm font-light max-w-xs">Tratamientos hidratantes para
+                            fortalecer y nutrir.</p>
+                    </div>
+                    <span class="serif text-2xl text-primary-container">Desde $35.000</span>
+                </div>
+            </div>
+            <div
+                class="bg-surface p-12 group hover:bg-surface-container-low transition-colors duration-500 flex items-center justify-center border-2 border-dashed border-outline-variant/30">
+                <div class="text-center">
+                    <p class="serif italic text-lg mb-4">Looking for something specific?</p>
+                    <button
+                        class="text-primary uppercase tracking-widest text-xs font-bold border-b border-primary pb-1">Consult
+                        with Daniela</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Testimonials Section -->
+    <section class="py-32 px-12 md:px-24 bg-surface-container-low" id="testimonials">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-24">
+                <h2 class="serif text-5xl md:text-7xl mb-4">Client Experiences</h2>
+                <p class="uppercase tracking-[0.5em] text-outline text-xs">Words From Our Community</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <!-- Testimonial 1 -->
+                <div
+                    class="bg-surface p-10 border border-outline-variant/20 hover:border-primary/40 transition-all duration-500 relative flex flex-col h-full">
+                    <div class="flex justify-center mb-8">
+                        <div class="w-[100px] h-[100px] rounded-full overflow-hidden border-2 border-primary/30 p-1">
+                            <div
+                                class="w-full h-full rounded-full bg-surface-container-highest flex items-center justify-center overflow-hidden">
+                                <img alt="Client portrait" class="w-full h-full object-cover grayscale"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2ePsm7gdn3Lnht3rr90T5dx6HUcdmuHOoKvcjiXaqZdis-mlcttgXEtRyCSvXx1F0xUYOLY8x3ygsq8pgmibWWCjMonyMXnFRc5Tt_xDlygASWKYvxmK7zmmUgVGkAFh_oQUNUIrYoHaQnhGVtdlqd6MSwSeHpNrF-WWKDOnVx76456LeVZ0V1Us8FK_wT9nNOCKXLD5wBACI_ZBermGHGOSJOhagsEeCDx0xxeGu6qqx_rGR77IA_Ss2H4HGlolYbERRpKh0M-uV" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex-grow">
+                        <span
+                            class="material-symbols-outlined text-primary-container/30 text-4xl block mb-4">format_quote</span>
+                        <p class="serif italic text-lg leading-relaxed mb-8 text-on-surface">
+                            "El nivel de detalle y profesionalismo de Daniela es insuperable. Salí con un color
+                            increíble y el cabello más sano que nunca."
+                        </p>
+                    </div>
+                    <div class="mt-auto border-t border-outline-variant/10 pt-6">
+                        <h4 class="font-bold uppercase tracking-widest text-xs text-primary">Isabel Rodríguez</h4>
+                        <p class="text-[10px] text-outline uppercase tracking-[0.2em] mt-1">Balayage Signature</p>
+                    </div>
+                </div>
+                <!-- Testimonial 2 -->
+                <div
+                    class="bg-surface p-10 border border-outline-variant/20 hover:border-primary/40 transition-all duration-500 relative flex flex-col h-full">
+                    <div class="flex justify-center mb-8">
+                        <div class="w-[100px] h-[100px] rounded-full overflow-hidden border-2 border-primary/30 p-1">
+                            <div
+                                class="w-full h-full rounded-full bg-surface-container-highest flex items-center justify-center overflow-hidden">
+                                <img alt="Client portrait" class="w-full h-full object-cover grayscale"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxEttzePYjMWCVEqcutWKFy2ZeY-YbWWGR3S4zkFEimkqVyXb_xjHWodNbcmDbUVtcNiZ8YcbTh070E-hZHxPcGPyvfRNqTqjUJ2ax0CFCMpU4CGrzEXtGuULJ4Hassr-xE_gOejbLTxRJPi_eqBdesnM-hSZyb37G7QWEhVYVdPfO8POERE629fNIdDJMEBgBCF1MYh_XFUctXr2zKFxPHGnC61oq8QOTjLJVHneThDLLHvPnSlRHXTyHI-azUw1An9572kg4yG2W" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex-grow">
+                        <span
+                            class="material-symbols-outlined text-primary-container/30 text-4xl block mb-4">format_quote</span>
+                        <p class="serif italic text-lg leading-relaxed mb-8 text-on-surface">
+                            "Mi primera experiencia con el alisado orgánico y fue transformadora. Sin olores fuertes y
+                            un resultado liso natural perfecto."
+                        </p>
+                    </div>
+                    <div class="mt-auto border-t border-outline-variant/10 pt-6">
+                        <h4 class="font-bold uppercase tracking-widest text-xs text-primary">Carolina Soto</h4>
+                        <p class="text-[10px] text-outline uppercase tracking-[0.2em] mt-1">Alisado Orgánico</p>
+                    </div>
+                </div>
+                <!-- Testimonial 3 -->
+                <div
+                    class="bg-surface p-10 border border-outline-variant/20 hover:border-primary/40 transition-all duration-500 relative flex flex-col h-full">
+                    <div class="flex justify-center mb-8">
+                        <div class="w-[100px] h-[100px] rounded-full overflow-hidden border-2 border-primary/30 p-1">
+                            <div
+                                class="w-full h-full rounded-full bg-surface-container-highest flex items-center justify-center overflow-hidden">
+                                <img alt="Client portrait" class="w-full h-full object-cover grayscale"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsNGyYu8-r-YSUWx9Iv3wNjPtoUTKBbrBIrXMLyH-kWepD_DUIFdKZiFuc7Iapft0vHwRvEuDckB8rQ2TIUPuVPC3u1ff2wL-LEoaP4a9kwxeRdBUqYV6o4zeGgbK2xJhGx4O90pI-_txqqaEwgZD6R-CIdV0sYoj2F9k6nrvQyydHJtzVUxVmqv5nXEZgBdtW3NUYW7OiA2ihIO5jSHaRInbtuJNe3d5ASpfsiOW_xuWF5f7gu5hABTzg2r6uX1A91IBf3T_4fMEv" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex-grow">
+                        <span
+                            class="material-symbols-outlined text-primary-container/30 text-4xl block mb-4">format_quote</span>
+                        <p class="serif italic text-lg leading-relaxed mb-8 text-on-surface">
+                            "Ganesha es un refugio en Maipú. La atención personalizada me hizo sentir en una sesión
+                            editorial de alta gama."
+                        </p>
+                    </div>
+                    <div class="mt-auto border-t border-outline-variant/10 pt-6">
+                        <h4 class="font-bold uppercase tracking-widest text-xs text-primary">Valentina Palma</h4>
+                        <p class="text-[10px] text-outline uppercase tracking-[0.2em] mt-1">Coloración Global</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Daniela González Section -->
+    <section class="py-32 bg-surface-container-lowest overflow-hidden" id="stylist">
+        <div class="max-w-7xl mx-auto px-12">
+            <div class="flex flex-col lg:flex-row gap-24 items-center">
+                <div class="w-full lg:w-1/2 relative">
+                    <div class="aspect-[4/5] bg-surface relative z-10">
+                        <img alt="Daniela González" class="w-full h-full object-cover"
+                            data-alt="Elegant portrait of a professional female hairstylist with confident posture in a minimalist high-end studio setting."
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuA66A5_I5Y6cM4RqZt-p5aweYNnKjjj2Iy-JhM1SM_nmx_HhCDCsmxyidOGxwC43VaKoNagEofS3PpzeSB5SHBgxNpBb1XRQ5_ilmoDjJH-Uc9m4ZMyh0zNlufgkoUdj37V8Rx3diiGV4ZLrFkvGvUlaXK2PLXtX8OhUHOdnrGLN00GY0CwNPO6aWi9KxkoG7y_XmP09KoMEoRcCavV27sM6r8ydgD_cEj7zmeArgMc6JKWH_bn80Ll53-cxEWd7hQu1f8b2NwdDGgD" />
+                    </div>
+                    <div
+                        class="absolute -top-12 -left-12 text-[200px] font-bold text-surface-container opacity-20 serif select-none z-0">
+                        DG</div>
+                    <p class="mt-4 text-[10px] uppercase tracking-widest text-outline text-right">Portrait Ref:
+                        800x1000px</p>
+                </div>
+                <div class="w-full lg:w-1/2">
+                    <span class="text-primary-container font-label uppercase tracking-[0.3em] text-xs block mb-6">Meet
+                        the Founder</span>
+                    <h2 class="serif text-5xl md:text-7xl mb-12">Daniela <br /><span class="italic">González</span></h2>
+                    <div class="space-y-6 text-on-surface-variant font-light leading-relaxed">
+                        <p>
+                            Soy Daniela González, fundadora de Peluquería Ganesha, ubicada en Maipú, Santiago. Mi pasión
+                            es realzar la belleza de cada mujer a través de técnicas profesionales, personalizadas y
+                            enfocadas en el cuidado del cabello.
+                        </p>
+                        <p>
+                            Me especializo en coloración capilar, con formación en balayage, logrando resultados
+                            naturales, modernos y adaptados a cada estilo. Además, soy especialista en alisados
+                            orgánicos, ideales para quienes buscan suavidad, brillo y control del frizz sin dañar la
+                            fibra capilar.
+                        </p>
+                        <p>
+                            También realizo decoloraciones globales, trabajando siempre con productos y procesos que
+                            priorizan la salud del cabello. Complemento cada servicio con tratamientos capilares
+                            reparadores e hidratantes, diseñados para fortalecer, recuperar y mantener un cabello sano y
+                            luminoso.
+                        </p>
+                        <p class="italic serif text-on-surface">
+                            "En Peluquería Ganesha, mi compromiso es entregar una experiencia profesional, cercana y de
+                            alta calidad, para que cada clienta se sienta segura, hermosa y feliz con su
+                            transformación."
+                        </p>
+                    </div>
+                    <div class="mt-12 flex gap-6">
+                        <span class="material-symbols-outlined text-primary text-4xl">ink_pen</span>
+                        <div class="w-full h-px bg-outline-variant self-center"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Location & Socials -->
+    <section class="py-32 px-12 md:px-24 bg-surface" id="location">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+            <div class="lg:col-span-2 relative h-[500px] bg-surface-container">
+                <!-- Map Representation -->
+                <div class="absolute inset-0 bg-[#1a1a1a] flex items-center justify-center">
+                    <div class="text-center">
+                        <span class="material-symbols-outlined text-primary text-6xl mb-4">location_on</span>
+                        <h4 class="serif text-2xl">Sierra Blanca 4221</h4>
+                        <p class="text-outline uppercase tracking-widest text-xs">Maipú, Santiago de Chile</p>
+                        <p class="mt-4 text-[10px] text-outline/50">MAP COMPONENT: MAIPÚ, SANTIAGO</p>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-surface-container-high p-12 flex flex-col justify-between">
+                <div>
+                    <h3 class="serif text-4xl mb-8">Visit Us</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <span class="material-symbols-outlined text-primary">schedule</span>
+                            <div>
+                                <p class="text-xs uppercase tracking-widest text-outline mb-1">Hours</p>
+                                <p class="text-sm">Mon — Sat: 10:00 - 20:00</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <span class="material-symbols-outlined text-primary">call</span>
+                            <div>
+                                <p class="text-xs uppercase tracking-widest text-outline mb-1">Contact</p>
+                                <p class="text-sm">+56 9 1234 5678</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-12">
+                    <p class="text-xs uppercase tracking-[0.3em] text-outline mb-6">Digital Editorial</p>
+                    <div class="flex gap-6">
+                        <a class="w-12 h-12 border border-outline-variant flex items-center justify-center hover:bg-primary hover:text-on-primary transition-all duration-300"
+                            href="#">
+                            <span class="material-symbols-outlined text-xl">camera</span>
+                        </a>
+                        <a class="w-12 h-12 border border-outline-variant flex items-center justify-center hover:bg-primary hover:text-on-primary transition-all duration-300"
+                            href="#">
+                            <span class="material-symbols-outlined text-xl">share</span>
+                        </a>
+                        <a class="w-12 h-12 border border-outline-variant flex items-center justify-center hover:bg-primary hover:text-on-primary transition-all duration-300"
+                            href="#">
+                            <span class="material-symbols-outlined text-xl">chat</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer
+        class="bg-[#0E0E0E] flex flex-col md:flex-row justify-between items-center px-12 py-16 w-full border-t border-[#4D4635]/15">
+        <div class="mb-8 md:mb-0">
+            <div class="text-lg font-bold text-[#F3CA50] font-['Noto_Serif'] tracking-widest mb-2 uppercase">GANESHA
+            </div>
+            <p class="text-[#E5E2E1]/60 font-['Manrope'] uppercase tracking-[0.1em] text-[10px]">THE EDITORIAL ATELIER
+                EXPERIENCE</p>
+        </div>
+        <div class="text-center md:text-right">
+            <div class="flex gap-8 mb-4 justify-center md:justify-end">
+                <a class="text-[#E5E2E1]/60 hover:text-[#F3CA50] transition-colors font-['Manrope'] uppercase tracking-[0.1em] text-[12px]"
+                    href="#">Instagram</a>
+                <a class="text-[#E5E2E1]/60 hover:text-[#F3CA50] transition-colors font-['Manrope'] uppercase tracking-[0.1em] text-[12px]"
+                    href="#">Facebook</a>
+                <a class="text-[#E5E2E1]/60 hover:text-[#F3CA50] transition-colors font-['Manrope'] uppercase tracking-[0.1em] text-[12px]"
+                    href="#">Twitter</a>
+            </div>
+            <p class="text-[#E5E2E1]/40 font-['Manrope'] uppercase tracking-[0.1em] text-[10px]">© 2024 THE GANESHA
+                EDITORIAL. ALL RIGHTS RESERVED.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
